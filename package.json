@@ -1,0 +1,23 @@
+{
+  "name": "qa-cypress-portfolio",
+  "version": "2.0.0",
+  "description": "Projeto de automação E2E com Cypress estruturado com boas práticas para portfólio QA.",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome"
+  },
+  "keywords": [
+    "qa",
+    "cypress",
+    "automation",
+    "e2e",
+    "testing"
+  ],
+  "author": "Vitor Coelho",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^14.5.4"
+  }
+}
