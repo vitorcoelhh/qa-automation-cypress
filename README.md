@@ -114,3 +114,4 @@ npm run cy:run:chrome
 ## Observação
 
 Este repositório foi criado para fins de estudo, demonstração técnica e apresentação profissional de automação de testes.
+trigger actions
